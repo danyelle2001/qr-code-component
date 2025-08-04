@@ -1,0 +1,76 @@
+/* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen layout setup */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: hsl(212, 45%, 89%);
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Keep everything vertically stacked and spaced */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 2rem 1rem;
+}
+
+/* Card styles */
+.card {
+  width: 100%;
+  max-width: 320px;
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); /* Soft light shadow */
+  margin-bottom: 1.5rem;
+  width: 90vw;
+  max-width: 320px;
+}
+
+.qr-image {
+    width: 100%;
+    border-radius: .75rem;
+    margin-bottom:.75rem;
+}
+
+.text-box {
+    max-width: 100%;
+    padding: 0.25rem;
+    padding-top: .4rem;
+}
+
+h1 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  color: hsl(218, 44%, 22%);
+}
+
+p {
+  font-size: 1rem; /* 15px */
+  color: hsl(216, 15%, 48%);
+}
+
+/* Attribution at the bottom */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: hsl(216, 15%, 48%);
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (min)
